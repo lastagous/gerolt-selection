@@ -31,7 +31,7 @@
 
   export let stepIndex;
 
-  const STAGE_INDEX = { penumbra: 0, umbra: 1, obscurum: 2 };
+  const STAGE_INDEX = { penumbra: 0, umbra: 1, obscurum: 2, eclipticum: 3, occultum: 4 };
 
   let stepsData = null;
   let itemsMap = {};
@@ -195,10 +195,14 @@
         武器ごとに繰り返す
         <span class="ml-1 text-[10px] font-normal text-gs-gold/70 bg-gs-gold/10 border border-gs-gold/30 rounded px-1 py-0.5">繰り返し</span>
       </p>
-      <p class="leading-relaxed">{@html buildPerWeaponBody(sd.perWeapon, $selectedJob)}</p>
-      <p class="text-xs text-gs-muted mt-1">
-        ※ {@html oreItemHtml(sd.perWeapon.oreItemId)} は<PwHowCell how={sd.perWeapon.oreHow} {currencies} />できます。
-      </p>
+      {#if sd.perWeapon.bodyParts}
+        <p class="leading-relaxed">{@html renderBodyParts(sd.perWeapon.bodyParts)}</p>
+      {:else}
+        <p class="leading-relaxed">{@html buildPerWeaponBody(sd.perWeapon, $selectedJob)}</p>
+        <p class="text-xs text-gs-muted mt-1">
+          ※ {@html oreItemHtml(sd.perWeapon.oreItemId)} は<PwHowCell how={sd.perWeapon.oreHow} {currencies} />できます。
+        </p>
+      {/if}
     </li>
   </ol>
 {/if}

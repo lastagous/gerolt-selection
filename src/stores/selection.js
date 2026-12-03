@@ -16,8 +16,8 @@ export const WEAPONS = [
   { key: "MW", name: "Manderville Weapon", level: 90,  patch: "6.25 - 6.55",
     stepPatches: ["6.25","6.35","6.45","6.55"],
     jobs: ["PLD","WAR","DRK","GNB","WHM","SCH","AST","SGE","MNK","DRG","NIN","SAM","RPR","BRD","MCH","DNC","BLM","SMN","RDM"] },
-  { key: "PW", name: "Phantom Weapon",     level: 100, patch: "7.25 - 7.41",
-    stepPatches: ["7.25","7.31","7.41"],
+  { key: "PW", name: "Phantom Weapon",     level: 100, patch: "7.25 - 7.55",
+    stepPatches: ["7.25","7.31","7.41","7.55","7.55"],
     jobs: ["PLD","WAR","DRK","GNB","WHM","SCH","AST","SGE","MNK","DRG","NIN","SAM","RPR","VPR","BRD","MCH","DNC","BLM","SMN","RDM","PCT"] },
 ];
 

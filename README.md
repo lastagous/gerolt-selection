@@ -16,7 +16,7 @@ FF14 レリック武器の作成進捗を管理するツールです。
 | EW | Eureka Weapon | 70 | 4.25 – 4.55 |
 | RW | Resistance Weapon | 80 | 5.25 – 5.55 |
 | MW | Manderville Weapon | 90 | 6.25 – 6.55 |
-| PW | Phantom Weapon | 100 | 7.25 – 7.41 |
+| PW | Phantom Weapon | 100 | 7.25 – 7.55 |
 
 ---
 

@@ -9,7 +9,7 @@
 
   let changelogOpen = false;
 
-  const LATEST_DATE = "2026.04.29";
+  const LATEST_DATE = "2026.12.03";
 
   const LOGOS = [
     { filePath: `${base}/logo/title/Fwt0U7IaQAMkANo.png`,              creatorName: "らすと",           link: "https://twitter.com/lastagous" },

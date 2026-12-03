@@ -10,7 +10,7 @@
       {
         "heading": "デミアートマを集める",
         "bodyParts": [
-          { "type": "text", "html": "蜃気楼の町（クレセントアイル）の<strong>リュデルセイル</strong>からクエストを受注し、以下のデミアートマを各 3 個（計 18 個）納品する。<br>各色はクレセントアイル南征編の各エリア、または対応する黄金郷エリアの FATE / CE で入手できる。" }
+          { "type": "text", "html": "蜃気楼の町（クレセントアイル）の<strong>リディルセイル</strong>からクエストを受注し、以下のデミアートマを各 3 個（計 18 個）納品する。<br>各色はクレセントアイル南征編の各エリア、または対応する黄金郷エリアの FATE / CE で入手できる。" }
         ],
         "items": [
           { "itemId": 47744, "qty": 3, "how": { "type": "fate_ce", "zones": ["クレセントアイル南征編", "オルコ・パチャ"] } },
@@ -54,7 +54,7 @@
         "items": [
           { "itemId": 46854, "qty": 1, "how": { "type": "gil_purchase", "amount": 300000, "npc": "ゴーペル", "location": "トライヨラ よろず屋" } },
           { "itemId": 46852, "qty": 1, "how": { "type": "bicolor_exchange", "qty": 600, "bicolorItemId": 26807, "bicolorIconId": 65071, "npc": "ラルルック", "location": "ヤクテル樹海 広域交易商", "alsoMarket": true } },
-          { "itemId": 46855, "qty": 1, "how": { "type": "craft_or_market", "crafters": ["鍛治師", "甲冑師", "彫金師"], "recipe": "秘伝書12巻" } },
+          { "itemId": 46855, "qty": 1, "how": { "type": "craft_or_market", "crafters": ["鍛冶師", "甲冑師", "彫金師"], "recipe": "秘伝書12巻" } },
           { "itemId": 46856, "qty": 1, "how": { "type": "craft_or_market", "crafters": ["木工師", "革細工師", "裁縫師"], "recipe": "秘伝書12巻" } },
           { "itemId": 46857, "qty": 1, "how": { "type": "craft_or_market", "crafters": ["錬金術師", "調理師"], "recipe": "秘伝書12巻" } }
         ],
@@ -93,7 +93,7 @@
   {
     "key": "obscurum",
     "title": "ファントムオブスキュラム",
-    "subtitle": "IL 775（最終段階）",
+    "subtitle": "IL 775",
     "patch": "Patch 7.41",
     "achievementKey": "obscurum",
     "questIds": [70990, 70991, 70992],
@@ -106,8 +106,8 @@
         ],
         "items": [
           { "itemId": 50054, "qty": 1, "how": { "type": "gil_purchase", "amount": 500000, "npc": "ゴーペル", "location": "トライヨラ よろず屋" } },
-          { "itemId": 50055, "qty": 1, "how": { "type": "craft_or_market", "crafters": ["鍛治師", "甲冑師", "彫金師"], "recipe": "秘伝書12巻" } },
-          { "itemId": 50056, "qty": 1, "how": { "type": "craft_or_market", "crafters": ["木工師", "革細工師", "裁縫師"], "recipe": "秘伝書12巻" } },
+          { "itemId": 50056, "qty": 1, "how": { "type": "craft_or_market", "crafters": ["鍛冶師", "甲冑師", "彫金師"], "recipe": "秘伝書12巻" } },
+          { "itemId": 50055, "qty": 1, "how": { "type": "craft_or_market", "crafters": ["木工師", "革細工師", "裁縫師"], "recipe": "秘伝書12巻" } },
           { "itemId": 50057, "qty": 1, "how": { "type": "craft_or_market", "crafters": ["錬金術師", "調理師"], "recipe": "秘伝書12巻" } }
         ],
         "note": null
@@ -150,6 +150,90 @@
         "npc": "アーミナ",
         "location": "蜃気楼の町"
       }
+    }
+  },
+  {
+    "key": "eclipticum",
+    "title": "ファントムイクリプティカム",
+    "subtitle": "IL 790",
+    "patch": "Patch 7.55",
+    "achievementKey": null,
+    "questIds": [71038, 71039, 71040],
+    "onetime": [
+      {
+        "heading": "素材を集める",
+        "bodyParts": [
+          { "type": "quest", "id": 71038 },
+          { "type": "text", "html": " を蜃気楼の町の<strong>リディルセイル</strong>から受注し、以下のアイテムを集めて<strong>ゲロルト</strong>に渡す。" }
+        ],
+        "items": [
+          { "itemId": 50970, "qty": 1, "how": { "type": "gil_purchase", "amount": 500000, "npc": "ゴーペル", "location": "トライヨラ よろず屋" } },
+          { "itemId": 50972, "qty": 1, "how": { "type": "craft_or_market", "crafters": ["鍛冶師", "甲冑師", "彫金師"], "recipe": "秘伝書12巻" } },
+          { "itemId": 50971, "qty": 1, "how": { "type": "craft_or_market", "crafters": ["木工師", "革細工師", "裁縫師"], "recipe": "秘伝書12巻" } },
+          { "itemId": 50973, "qty": 1, "how": { "type": "craft_or_market", "crafters": ["錬金術師", "調理師"], "recipe": "秘伝書12巻" } }
+        ],
+        "note": null
+      },
+      {
+        "heading": "ファントムディスペラーを集める",
+        "bodyParts": [
+          { "type": "quest", "id": 71039 },
+          { "type": "text", "html": " で、3種類のファントムディスペラーを各 100 個（計 300 個）<strong>ゲロルト</strong>に渡す。" }
+        ],
+        "howLabel": "入手方法",
+        "items": [
+          { "itemId": 50974, "qty": 100, "how": { "type": "text", "value": "ルーレット：ハイレベリング（13 個/回）、北征編の対応する CE（10 個）・F.A.T.E.（3 個）" } },
+          { "itemId": 50975, "qty": 100, "how": { "type": "text", "value": "ルーレット：討伐・討滅戦（5 個/回）、北征編の対応する CE（10 個）・F.A.T.E.（3 個）" } },
+          { "itemId": 50976, "qty": 100, "how": { "type": "text", "value": "ルーレット：ノーマルレイド（5 個/回）、北征編の対応する CE（10 個）・F.A.T.E.（3 個）" } }
+        ],
+        "note": "※ 北征編では、CE・F.A.T.E. ごとに出る種類が決まっています。フォークタワー：魔の塔（極を含む）では入手できません。"
+      }
+    ],
+    "perWeapon": {
+      "questId": 71040,
+      "prevStageKey": "obscurum",
+      "oreItemId": 50977,
+      "oreQty": 3,
+      "oreHow": {
+        "type": "tome_exchange",
+        "tomeRole": "semiCurrent",
+        "tomeQty": 1500,
+        "npc": "アーミナ",
+        "location": "蜃気楼の町"
+      }
+    }
+  },
+  {
+    "key": "occultum",
+    "title": "ファントムオカルタム",
+    "subtitle": "IL 795（最終段階）",
+    "patch": "Patch 7.55",
+    "achievementKey": "occultum",
+    "questIds": [71041],
+    "onetime": [
+      {
+        "heading": "戦闘の記憶を集める",
+        "bodyParts": [
+          { "type": "quest", "id": 71041 },
+          { "type": "text", "html": " を受注すると、キーアイテム<strong>ナレッジクリスタル</strong>を受け取る。黄金のレガシーのフィールドとコンテンツで戦闘の記憶を集め、すべて集まってクリスタルが七色に光ったら<strong>ゲロルト</strong>に話しかける。" }
+        ],
+        "nameLabel": "対象",
+        "howLabel": "内容",
+        "items": [
+          { "name": "黄金のレガシーの各フィールド（6 エリア）", "how": { "type": "text", "value": "黒いマーカーの付いた指定モンスターの討伐と、F.A.T.E. の最高評価での達成" } },
+          { "name": "黄金のレガシーのレベリングダンジョン",     "how": { "type": "text", "value": "5 か所をクリア" } },
+          { "name": "黄金のレガシーのエキスパートダンジョン",   "how": { "type": "text", "value": "各ダンジョンをクリア" } },
+          { "name": "黄金のレガシーの討滅戦（ノーマル）",       "how": { "type": "text", "value": "7 戦をクリア" } },
+          { "name": "黄金のレガシーのアライアンスレイド",       "how": { "type": "text", "value": "3 か所をクリア" } },
+          { "name": "至天の座アルカディア（ノーマル）",         "how": { "type": "text", "value": "各層をクリア" } }
+        ],
+        "note": "※ 最後にサブステータスを 3 つ選ぶ（2 つが 447、1 つが 108）。選び直しは蜃気楼の町の NPC「ブリギッド」で新月鉱石を渡して行う。"
+      }
+    ],
+    "perWeapon": {
+      "bodyParts": [
+        { "type": "text", "html": "1 本目を完成させた後は、ファントムイクリプティカムの武器を蜃気楼の町の NPC <strong>ドドックリ</strong>に渡すだけで交換できる（戦闘の記憶は不要）。" }
+      ]
     }
   }
 ]
